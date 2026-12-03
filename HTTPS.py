@@ -11,7 +11,7 @@ sensor = dht.DHT22(machine.Pin(21))
 led = machine.Pin("LED", machine.Pin.OUT)
 
 SSID = 'Sofia'
-PASSWORD = 'Tjorven123'
+PASSWORD = my password
 
 wlan = network.WLAN(network.STA_IF)
 wlan.active(True)
